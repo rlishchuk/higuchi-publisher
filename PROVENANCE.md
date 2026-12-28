@@ -1,6 +1,6 @@
 # Verifying the release
 
-The private GitLab pipeline records an in-toto statement with the source commit, lockfile digest, build job and SHA-256 digests for the three plugin files. A separate signing job verifies the outputs again and signs the statement with Ed25519. GitHub Actions checks that signature and compares all published files before countersigning the SLSA v1 predicate.
+The private GitLab pipeline records an in-toto statement with the source commit, lockfile digest, build job and SHA-256 digests for the three plugin files. A separate signing job verifies the outputs again and signs the statement with Ed25519. GitHub Actions checks that signature and compares all published files before signing a verification record containing the original signed SLSA v1 statement.
 
 For this release the signed build is a subsequent reproduction of the distributed files. It does not establish the history of the original upload.
 

@@ -1,10 +1,9 @@
 {
-  "version": "0.8.11",
-  "verification": "Release assets match SHA-256 values approved from the private CI build",
-  "sourceCommit": "0f33c74b7619c4186beca60988f90d5ee1ffabcb",
+  "sourceCommit": "741490292f0d8cd79e43e7dabd65b03801f15117",
   "sha256": {
+    "manifest.json": "5bf64b76109051080028d811583e412a421278863f6e0cd004c0c40e02d8b4f8",
     "main.js": "b07c06cef0d67f55e5dd5ae2e156ca46cf54d94ad8801a80d151aab81b6669ff",
-    "manifest.json": "ab4bbe77d508bf7620aa5d0dd72e36dbfbe6dc1a283730100231dc7099058ea0",
     "styles.css": "526528a0a0502354346f9ca9b253d07217706a37f5cb361341b72a126264b35c"
-  }
+  },
+  "version": "0.8.12"
 }

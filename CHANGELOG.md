@@ -1,5 +1,9 @@
 # История изменений
 
+## 0.8.12
+
+- This release adds signed build provenance. GitLab CI records the source commit and SHA-256 digests. A separate job signs the build statement. GitHub Actions verifies the signature and all three release files. Plugin behavior is unchanged.
+
 ## 0.8.11
 
 - Publisher now stops if the article outline is unavailable or has changed during an edit. If you moved your articles, reconnect the existing folder in the sidebar or settings.

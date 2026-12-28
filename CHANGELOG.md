@@ -1,5 +1,9 @@
 # История изменений
 
+## 0.8.11
+
+- Publisher now stops if the article outline is unavailable or has changed during an edit. If you moved your articles, reconnect the existing folder in the sidebar or settings.
+
 ## 0.8.10
 
 - Add Russian, English and Simplified Chinese interface options.

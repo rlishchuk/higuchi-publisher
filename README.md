@@ -1,6 +1,8 @@
-# Higuchi Publisher 0.8.10
+# Higuchi Publisher 0.8.11
 
 Draft articles, prepare text and illustrations for Dzen, and export to Markdown or HTML. The interface supports English, Russian, and Simplified Chinese. Requires desktop Obsidian 1.13.0 or later.
+
+Publisher now stops if the article outline is unavailable or has changed during an edit. If you moved your articles, reconnect the existing folder in the sidebar or settings.
 
 ## Installation
 
